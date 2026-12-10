@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/cydran/cydran-todomvc#readme",
   "dependencies": {
-    "@cydran/cydran": "0.5.1",
+    "@cydran/cydran": "0.6.0",
     "dexie": "4.4.7",
     "todomvc-app-css": "2.4.3",
     "todomvc-common": "1.0.5",
@@ -36,7 +36,7 @@
   ],
   "devDependencies": {
     "copy-files-from-to": "4.0.1",
-    "local-web-server": "^5.4.2",
-    "rimraf": "6.1.3"
+    "local-web-server": "5.4.2",
+    "rimraf": "6.1.4"
   }
 }
