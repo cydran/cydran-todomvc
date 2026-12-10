@@ -1,6 +1,5 @@
 import { Dexie } from "/js/data/dexie.mjs";
-
-const To = cydran.To;
+import { To } from "/js/cydran.mjs";
 
 const DB_NAME = "todolist-dexie";
 const TBL_TD = "todos";

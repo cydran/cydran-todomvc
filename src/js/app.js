@@ -1,3 +1,4 @@
+import { argumentsBuilder as ab, Component, create, PropertyKeys, To } from '/js/cydran.mjs';
 import { TodoRepo, MSG } from './data/repo.js';
 import { TodoEntity } from './data/TodoEntity.js';
 import { uuidv7 } from "/js/uuidv7.js";
@@ -6,12 +7,6 @@ import { uuidv7 } from "/js/uuidv7.js";
 /*
 import {argumentsBuilder as ab, PropertyKeys, uuidV7, Component} from "../node_modules/cydran/dist/cydran.js";
 */
-
-const ab = cydran.argumentsBuilder;
-const Component = cydran.Component;
-const create = cydran.create;
-const PropertyKeys = cydran.PropertyKeys;
-const To = cydran.To;
 
 const KEY_ENTER = 'Enter';
 const KEY_ESC = 'Escape';
