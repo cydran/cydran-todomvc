@@ -3,11 +3,6 @@ import { TodoRepo, MSG } from './data/repo.js';
 import { TodoEntity } from './data/TodoEntity.js';
 import { uuidv7 } from "/js/uuidv7.js";
 
-// import quotes from "./data/quotes.json" with {type: 'json'};
-/*
-import {argumentsBuilder as ab, PropertyKeys, uuidV7, Component} from "../node_modules/cydran/dist/cydran.js";
-*/
-
 const KEY_ENTER = 'Enter';
 const KEY_ESC = 'Escape';
 const EMPTY_STR = '';
