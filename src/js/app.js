@@ -1,33 +1,15 @@
 import { argumentsBuilder as ab, Component, create, PropertyKeys, To } from '/js/cydran.mjs';
+import { PROPERTIES as CUSTOM_PROPS, EMPTY_STR } from './properties.js';
 import { TodoRepo, MSG } from './data/repo.js';
 import { TodoEntity } from './data/TodoEntity.js';
 import { uuidv7 } from "/js/uuidv7.js";
 
 const KEY_ENTER = 'Enter';
 const KEY_ESC = 'Escape';
-const EMPTY_STR = '';
 
 const TODO_CHANNEL = 'TODOS';
 const RMV_TODO = 'removeTodo';
 const PATCH_TODO = 'patchTodo';
-
-const DATA_SRLZ_LVL = 'cydran.logging.TodoRepo.level';
-const TODOITEM_LOGRS = 'cydran.logging.todoitem.level';
-const PERSONALIZED = 'todo.person';
-
-const PROPERTIES = {
-	[PERSONALIZED]: EMPTY_STR,
-	[PropertyKeys.CYDRAN_STRICT_ENABLED]: true,
-	[PropertyKeys.CYDRAN_STRICT_STARTPHRASE]:
-		"The first 90% of the code accounts for the first 90% of the development time. The remaining 10% of the code accounts for the other 90% of the development time. (Tom Cargill)",
-	[`${PropertyKeys.CYDRAN_LOG_COLOR_PREFIX}.debug`]: '#00f900',
-	[PropertyKeys.CYDRAN_LOG_LEVEL]: 'trace',
-	[PropertyKeys.CYDRAN_LOG_LABEL]: 'ctdmvc',
-	[PropertyKeys.CYDRAN_LOG_LABEL_VISIBLE]: false,
-	[PropertyKeys.CYDRAN_LOG_PREAMBLE_ORDER]: 'level:name',
-	[DATA_SRLZ_LVL]: 'trace',
-	[TODOITEM_LOGRS]: 'trace'
-};
 
 const template = id =>
 	document.querySelector(`template[id=${id}]`).innerHTML.trim();
@@ -166,7 +148,7 @@ function rootCapability(ctxt) {
 	ctxt.registerPrototype(TodoItem.name, TodoItem, ab().withTransmitter().build());
 }
 
-const stage = create('body>div#appbody', PROPERTIES, rootCapability);
+const stage = create('body>div#appbody', CUSTOM_PROPS, rootCapability);
 stage.addInitializer(null, s => {
 	s.setComponentByObjectId('App');
 });
