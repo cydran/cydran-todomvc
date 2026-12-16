@@ -1,4 +1,4 @@
-import { argumentsBuilder as ab, Component, create, PropertyKeys, To } from '/js/cydran.mjs';
+import { argumentsBuilder as ab, Component, create, PropertyKeys, ToContexts as To } from '/js/cydran.mjs';
 import { PROPERTIES as CUSTOM_PROPS, EMPTY_STR } from './properties.js';
 import { TodoRepo, MSG } from './data/repo.js';
 import { TodoEntity } from './data/TodoEntity.js';

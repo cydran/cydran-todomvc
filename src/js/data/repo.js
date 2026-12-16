@@ -1,5 +1,5 @@
-import { Dexie } from "/js/data/dexie.mjs";
-import { To } from "/js/cydran.mjs";
+import { Dexie } from '/js/data/dexie.mjs';
+import { ToContexts as To } from '/js/cydran.mjs';
 
 const DB_NAME = "todolist-dexie";
 const TBL_TD = "todos";
