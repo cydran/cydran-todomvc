@@ -32,7 +32,7 @@
 			<h1>todos</h1>
 			<input class="new-todo" autofocus="true" autocomplete="off"
 				placeholder="What needs to be done?" c-onkeyup="m().addTodo(p().$event)"
-				c-model="m().newTodoValue">
+				c-model="m().newTodoValue" name="new-todo">
 		</header>
 		<section class="main" c-if="m().todos.length > 0">
 			<input id="toggle-all" class="toggle-all" type="checkbox"
@@ -64,10 +64,10 @@
 <template id="todoitem">
 	<li class="todo" c-class="{'completed': v().completed, 'editing': m().inEditMode}">
 		<div class="view">
-			<input class="toggle" type="checkbox" c-onclick="m().isComplete()"
-				c-checked="v().completed" /> <label c-ondblclick="m().edit()">{{v().title}}</label>
+			<input id="[[`${v().id}-cb`]]" name="todo-item" class="toggle" type="checkbox" c-onclick="m().isComplete()"
+				c-checked="v().completed" /> <label for="[[`${v().id}`]]" c-ondblclick="m().edit()">{{v().title}}</label>
 			<span class="destroy" c-onclick="m().killItem()" c-enabled="!m().inEditMode"></span>
-		</div> <input class="edit" type="text" c-model="v().title"
+		</div> <input id="[[v().id]]" class="edit" type="text" c-model="v().title"
 		c-onkeyup="m().tryUpdate(p().$event)" c-force-focus="m().inEditMode" />
 	</li>
 </template>

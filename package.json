@@ -35,8 +35,8 @@
     "uuidv7"
   ],
   "devDependencies": {
-    "copy-files-from-to": "4.0.1",
+    "copy-files-from-to": "5.0.0",
     "local-web-server": "5.4.2",
-    "rimraf": "6.1.4"
+    "rimraf": "6.1.7"
   }
 }
